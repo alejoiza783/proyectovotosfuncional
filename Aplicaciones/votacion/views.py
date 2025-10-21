@@ -908,5 +908,6 @@ def registrar_voto(request, proceso_id):
         messages.error(request, 'No se encontró su registro en el padrón electoral')
         return redirect('administracion:index')
     except Exception as e:
+        
         messages.error(request, f'Error al registrar el voto: {str(e)}')
         return redirect('administracion:index')
